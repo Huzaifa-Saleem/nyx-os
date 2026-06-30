@@ -1,0 +1,9 @@
+[package]
+name = "nyx-hash"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Pure-std non-cryptographic hashes (CRC-32, FNV-1a, DJB2) plus a correct SHA-256"
+
+[dependencies]
+

@@ -1,0 +1,9 @@
+[package]
+name = "nyx-window"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Nyx OS window-manager geometry model: rects, hit-testing, z-order stacking, focus, and tiling."
+
+[dependencies]
+

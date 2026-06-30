@@ -1,0 +1,9 @@
+[package]
+name = "nyx-csv"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "A tiny, dependency-free RFC-4180-ish CSV parser and writer for Nyx OS"
+
+[dependencies]
+

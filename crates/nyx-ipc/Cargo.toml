@@ -1,0 +1,14 @@
+[package]
+name = "nyx-ipc"
+description = "Nyx OS IPC: capability-passing message ports between services."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+nyx-core = { path = "../nyx-core" }
+
+[dev-dependencies]
+nyx-core = { path = "../nyx-core" }

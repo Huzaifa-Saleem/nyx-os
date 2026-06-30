@@ -1,0 +1,9 @@
+[package]
+name = "nyx-term"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Nyx OS minimal terminal/ANSI model: colors, cell styles, a character grid, and an ANSI/CSI parser."
+
+[dependencies]
+

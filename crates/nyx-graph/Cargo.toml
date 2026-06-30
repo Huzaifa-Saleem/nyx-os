@@ -1,0 +1,9 @@
+[package]
+name = "nyx-graph"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic directed graph with BFS, DFS, shortest path, and topological sort"
+
+[dependencies]
+

@@ -1,0 +1,9 @@
+[package]
+name = "nyx-locale"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Locale and i18n basics: tag parsing, RTL detection, number formatting, and plural categories"
+
+[dependencies]
+

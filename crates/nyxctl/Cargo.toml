@@ -1,0 +1,20 @@
+[package]
+name = "nyxctl"
+description = "Nyx OS command-line: a system report that ties the utility crates together."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "nyxctl"
+path = "src/main.rs"
+
+[dependencies]
+nyx-time = { path = "../nyx-time" }
+nyx-units = { path = "../nyx-units" }
+nyx-power = { path = "../nyx-power" }
+nyx-net = { path = "../nyx-net" }
+nyx-init = { path = "../nyx-init" }
+nyx-search = { path = "../nyx-search" }

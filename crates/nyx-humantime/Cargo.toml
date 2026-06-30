@@ -1,0 +1,9 @@
+[package]
+name = "nyx-humantime"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Human-friendly duration parsing and formatting using seconds as the base unit"
+
+[dependencies]
+

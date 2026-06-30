@@ -1,0 +1,9 @@
+[package]
+name = "nyx-toml"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "A dependency-free parser for a useful subset of TOML into a value tree"
+
+[dependencies]
+

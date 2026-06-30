@@ -1,0 +1,9 @@
+[package]
+name = "nyx-url"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "A pure-std URL parser with percent-encoding helpers"
+
+[dependencies]
+

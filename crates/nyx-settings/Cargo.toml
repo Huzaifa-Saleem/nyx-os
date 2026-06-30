@@ -1,0 +1,9 @@
+[package]
+name = "nyx-settings"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic, dependency-free typed settings registry with schemas, validation, and namespaced dotted keys."
+
+[dependencies]
+

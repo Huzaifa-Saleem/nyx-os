@@ -1,0 +1,10 @@
+[package]
+name = "nyx-init"
+description = "Nyx OS service supervisor: dependency-ordered startup, cycle detection, restart policies."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[dependencies]

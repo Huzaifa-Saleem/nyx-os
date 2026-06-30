@@ -1,0 +1,9 @@
+[package]
+name = "nyx-wrap"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Word-aware Unicode-scalar text wrapping with explicit-newline paragraph breaks"
+
+[dependencies]
+

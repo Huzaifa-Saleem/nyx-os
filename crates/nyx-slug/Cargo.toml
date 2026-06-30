@@ -1,0 +1,9 @@
+[package]
+name = "nyx-slug"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic URL/file slugify with Latin-1 transliteration, pure std, no deps"
+
+[dependencies]
+

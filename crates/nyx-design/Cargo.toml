@@ -1,0 +1,15 @@
+[package]
+name = "nyx-design"
+description = "Nyx OS design system: monochrome, fully-customizable theme + token engine."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+toml = { workspace = true }
+
+[features]
+default = []

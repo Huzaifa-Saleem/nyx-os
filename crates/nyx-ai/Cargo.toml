@@ -1,0 +1,23 @@
+[package]
+name = "nyx-ai"
+description = "Nyx OS AI Fabric: provider-agnostic model access with policy-based routing."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+async-trait = { workspace = true }
+# Optional blocking HTTP transport. Off by default so the core stays
+# dependency-light and fully offline; enable `net` for live provider calls.
+ureq = { version = "2", optional = true }
+
+[features]
+default = []
+net = ["dep:ureq"]
+
+[dev-dependencies]
+pollster = { workspace = true }

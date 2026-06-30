@@ -1,0 +1,9 @@
+[package]
+name = "nyx-power"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic battery and power-state model for Nyx OS"
+
+[dependencies]
+

@@ -1,0 +1,9 @@
+[package]
+name = "nyx-color"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Dependency-free color math: RGB/HSL/HSV conversions, hex parsing, and WCAG contrast for Nyx OS"
+
+[dependencies]
+

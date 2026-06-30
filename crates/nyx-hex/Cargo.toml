@@ -1,0 +1,9 @@
+[package]
+name = "nyx-hex"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Strict, dependency-free hexadecimal encoding and decoding for Nyx OS"
+
+[dependencies]
+

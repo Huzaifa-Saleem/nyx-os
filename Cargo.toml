@@ -1,0 +1,114 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/nyx-design",
+    "crates/nyx-ai",
+    "crates/nyx-core",
+    "crates/nyx-compat",
+    "crates/nyx-pkg",
+    "crates/nyx-ui",
+    "crates/nyx-init",
+    "crates/nyx-ipc",
+    "crates/nyx-vfs",
+    "crates/nyx-time",
+    "crates/nyx-units",
+    "crates/nyx-log",
+    "crates/nyx-power",
+    "crates/nyx-notify",
+    "crates/nyx-keymap",
+    "crates/nyx-net",
+    "crates/nyx-search",
+    "crates/nyx-clipboard",
+    "crates/nyx-locale",
+    "crates/nyx-process",
+    "crates/nyx-window",
+    "crates/nyx-scheduler",
+    "crates/nyx-settings",
+    "crates/nyx-audio",
+    "crates/nyx-display",
+    "crates/nyx-term",
+    "crates/nyx-semver",
+    "crates/nyx-hash",
+    "crates/nyx-hex",
+    "crates/nyx-base64",
+    "crates/nyx-mime",
+    "crates/nyx-cron",
+    "crates/nyx-shell",
+    "crates/nyx-json",
+    "crates/nyx-uuid",
+    "crates/nyx-ini",
+    "crates/nyx-glob",
+    "crates/nyx-env",
+    "crates/nyx-account",
+    "crates/nyx-update",
+    "crates/nyx-trash",
+    "crates/nyx-archive",
+    "crates/nyx-bitset",
+    "crates/nyx-lru",
+    "crates/nyx-ratelimit",
+    "crates/nyx-csv",
+    "crates/nyx-regex",
+    "crates/nyx-diff",
+    "crates/nyx-calendar",
+    "crates/nyx-permbits",
+    "crates/nyx-url",
+    "crates/nyx-querystring",
+    "crates/nyx-base32",
+    "crates/nyx-statemachine",
+    "crates/nyx-trie",
+    "crates/nyx-pqueue",
+    "crates/nyx-interval",
+    "crates/nyx-color",
+    "crates/nyx-markdown",
+    "crates/nyx-table",
+    "crates/nyx-wrap",
+    "crates/nyx-levenshtein",
+    "crates/nyx-humantime",
+    "crates/nyx-slug",
+    "crates/nyx-toml",
+    "crates/nyx-progress",
+    "crates/nyx-rope",
+    "crates/nyx-graph",
+    "crates/nyx-ulid",
+    "crates/nyx-quote",
+    "crates/nyx-wcwidth",
+    "crates/nyx-ansi",
+    "crates/nyx-geo",
+    "crates/nyx-rle",
+    "crates/nyxctl",
+    "crates/nyxsh",
+    "crates/nyx-compositor-preview",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+authors = ["Nyx OS contributors"]
+repository = "https://example.invalid/nyx-os"
+rust-version = "1.92"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+async-trait = "0.1"
+pollster = "0.3"
+tiny-skia = "0.11"
+fontdue = "0.9"
+
+# Build the rendering/preview tooling optimized even in dev so the
+# visual feedback loop stays fast.
+[profile.dev.package.tiny-skia]
+opt-level = 3
+[profile.dev.package.fontdue]
+opt-level = 3
+# Our own blur/blit/glow loops are pixel-heavy; optimize them in dev too so
+# the visual feedback loop stays fast.
+[profile.dev.package.nyx-compositor-preview]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "abort"

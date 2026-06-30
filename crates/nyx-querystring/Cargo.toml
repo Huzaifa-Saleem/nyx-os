@@ -1,0 +1,9 @@
+[package]
+name = "nyx-querystring"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic application/x-www-form-urlencoded query string parsing and building"
+
+[dependencies]
+

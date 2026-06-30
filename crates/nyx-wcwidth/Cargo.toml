@@ -1,0 +1,9 @@
+[package]
+name = "nyx-wcwidth"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Terminal display width of text using East-Asian Width rules"
+
+[dependencies]
+

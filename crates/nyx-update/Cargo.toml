@@ -1,0 +1,9 @@
+[package]
+name = "nyx-update"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic, network-free software-update model for Nyx OS"
+
+[dependencies]
+

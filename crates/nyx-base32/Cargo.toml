@@ -1,0 +1,9 @@
+[package]
+name = "nyx-base32"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Strict, dependency-free RFC 4648 Base32 encoding and decoding for Nyx OS"
+
+[dependencies]
+

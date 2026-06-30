@@ -1,0 +1,9 @@
+[package]
+name = "nyx-pqueue"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic explicit-priority queue (binary heap) with min/max ordering and FIFO tiebreak"
+
+[dependencies]
+

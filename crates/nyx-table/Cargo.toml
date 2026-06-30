@@ -1,0 +1,9 @@
+[package]
+name = "nyx-table"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic ASCII/Unicode box-drawing table formatter"
+
+[dependencies]
+

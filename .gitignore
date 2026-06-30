@@ -1,0 +1,18 @@
+# Rust build artifacts
+/target
+**/target/
+**/*.rs.bk
+*.pdb
+# Per-crate lockfiles (libraries; the workspace root Cargo.lock is the source of truth)
+crates/*/Cargo.lock
+
+# macOS
+.DS_Store
+
+# Editor / tooling state
+.claude/
+.vscode/
+.idea/
+
+# Keep: out/*.png (the rendered desktop gallery is a deliverable referenced by
+# the docs) and themes/*.toml.

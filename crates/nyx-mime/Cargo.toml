@@ -1,0 +1,9 @@
+[package]
+name = "nyx-mime"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic MIME type guessing from file extensions, paths, and magic bytes"
+
+[dependencies]
+

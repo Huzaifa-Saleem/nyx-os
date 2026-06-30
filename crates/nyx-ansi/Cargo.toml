@@ -1,0 +1,9 @@
+[package]
+name = "nyx-ansi"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Dependency-free ANSI escape-sequence builder for styling terminal text in Nyx OS"
+
+[dependencies]
+

@@ -1,0 +1,9 @@
+[package]
+name = "nyx-permbits"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Unix file permission bits: octal/symbolic parsing and formatting for Nyx OS"
+
+[dependencies]
+

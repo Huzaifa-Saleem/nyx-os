@@ -1,0 +1,9 @@
+[package]
+name = "nyx-rle"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Dependency-free byte-oriented run-length encoding and decoding for Nyx OS"
+
+[dependencies]
+

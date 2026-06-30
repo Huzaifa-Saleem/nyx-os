@@ -1,0 +1,9 @@
+[package]
+name = "nyx-display"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Display and monitor arrangement model for the virtual desktop"
+
+[dependencies]
+

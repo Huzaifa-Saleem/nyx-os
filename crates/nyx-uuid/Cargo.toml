@@ -1,0 +1,9 @@
+[package]
+name = "nyx-uuid"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Dependency-free UUID type with parsing, formatting, and deterministic RFC 4122 v5 (inline SHA-1)"
+
+[dependencies]
+

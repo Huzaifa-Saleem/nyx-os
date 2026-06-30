@@ -1,0 +1,28 @@
+[package]
+name = "nyx-compositor-preview"
+description = "Renders the Nyx OS desktop from design tokens to a PNG for visual iteration."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "nyx-preview"
+path = "src/main.rs"
+
+[dependencies]
+nyx-design = { path = "../nyx-design" }
+nyx-ui = { path = "../nyx-ui" }
+nyx-power = { path = "../nyx-power" }
+nyx-audio = { path = "../nyx-audio" }
+nyx-net = { path = "../nyx-net" }
+nyx-notify = { path = "../nyx-notify" }
+nyx-term = { path = "../nyx-term" }
+nyx-vfs = { path = "../nyx-vfs" }
+nyx-core = { path = "../nyx-core" }
+nyx-units = { path = "../nyx-units" }
+nyx-calendar = { path = "../nyx-calendar" }
+nyx-time = { path = "../nyx-time" }
+tiny-skia = { workspace = true }
+fontdue = { workspace = true }

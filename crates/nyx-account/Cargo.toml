@@ -1,0 +1,9 @@
+[package]
+name = "nyx-account"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic users and groups account database for Nyx OS"
+
+[dependencies]
+

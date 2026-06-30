@@ -1,0 +1,9 @@
+[package]
+name = "nyx-keymap"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Nyx OS keyboard shortcut model: keys, modifiers, chords, parsing, and a conflict-checked keymap registry."
+
+[dependencies]
+

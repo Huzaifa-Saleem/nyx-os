@@ -1,0 +1,27 @@
+# Nocturne — a custom Nyx theme.
+#
+# Demonstrates full customization: ad-hoc monochrome seeds (a blue-black base
+# and a warm off-white ink) plus a single electric accent. Everything else —
+# every surface, ink strength, border and shadow — is derived from these.
+# Render it with:  nyx-preview --theme themes/nocturne.toml
+
+name = "Nocturne"
+base = "#0B0D12"      # deep blue-black background
+ink  = "#ECEDF4"      # near-white foreground
+appearance = "dark"
+accent = "#7C9CFF"    # the one splash of color: electric periwinkle
+
+[typography]
+base_size = 15.0
+scale_ratio = 1.22
+# Prefer a geometric sans if installed, falling back gracefully.
+display = ["SF Pro Display", "Inter", "Helvetica Neue", "sans-serif"]
+
+[radii]
+md = 14.0
+lg = 20.0
+xl = 30.0
+
+[theme]
+# A touch more separation between the palette overlay and the wallpaper.
+overlay = "#161A22"

@@ -1,0 +1,18 @@
+[package]
+name = "nyxsh"
+description = "Nyx OS mini-shell: nyx-shell parsing + builtins over an in-memory nyx-vfs and nyx-env."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "nyxsh"
+path = "src/main.rs"
+
+[dependencies]
+nyx-shell = { path = "../nyx-shell" }
+nyx-vfs = { path = "../nyx-vfs" }
+nyx-env = { path = "../nyx-env" }
+nyx-core = { path = "../nyx-core" }

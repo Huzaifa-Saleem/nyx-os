@@ -1,0 +1,9 @@
+[package]
+name = "nyx-net"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic networking value types & parsing (addresses, MAC, CIDR, interfaces) with no sockets"
+
+[dependencies]
+

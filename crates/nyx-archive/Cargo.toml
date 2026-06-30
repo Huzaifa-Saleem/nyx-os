@@ -1,0 +1,9 @@
+[package]
+name = "nyx-archive"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Read-only TAR (ustar) archive reader operating on an in-memory byte slice"
+
+[dependencies]
+

@@ -1,0 +1,32 @@
+# A sample .nyx package manifest.
+#
+# Inspect it with:  cargo run -p nyx-pkg --example install
+
+[package]
+id = "io.nyx.notes"
+name = "Nyx Notes"
+version = "1.2.0"
+authors = ["The Nyx OS Authors"]
+
+[binary]
+format = "native"
+entry = "bin/notes"
+
+# Every capability the app may exercise is declared here, with a reason the
+# user sees at install time. The permission broker enforces exactly this set.
+
+[[capabilities]]
+scope = "files"
+access = "read_write"
+selector = "~/Documents/Notes"
+reason = "Store and edit your notes"
+
+[[capabilities]]
+scope = "network"
+access = "send"
+reason = "Sync your notes between devices"
+
+[[capabilities]]
+scope = "notifications"
+access = "write"
+reason = "Remind you about pinned notes"

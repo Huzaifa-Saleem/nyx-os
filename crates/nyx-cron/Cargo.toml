@@ -1,0 +1,9 @@
+[package]
+name = "nyx-cron"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic 5-field cron expression parser and field matcher (no calendar math)"
+
+[dependencies]
+

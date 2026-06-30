@@ -1,0 +1,9 @@
+[package]
+name = "nyx-semver"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic, std-only Semantic Versioning parsing, ordering, and requirement matching"
+
+[dependencies]
+
